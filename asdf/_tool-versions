@@ -22,7 +22,7 @@ trivy 0.67.2
 woodpecker-cli 3.17.0
 yamlfmt 0.16.0
 go-jsonnet 0.20.0 # depends on go and jq
-kind 0.27.0
+kind 0.33.0
 terraform 1.5.7
 yq 4.45.1
 azure-cli 2.90.0
